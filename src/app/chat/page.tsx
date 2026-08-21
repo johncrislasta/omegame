@@ -20,7 +20,7 @@ function ChatContent() {
   };
 
   return (
-    <div className="h-screen flex flex-col">
+    <div className="h-dvh flex flex-col">
       <header className="flex items-center justify-between px-4 py-3 bg-zinc-100 dark:bg-zinc-900 border-b border-zinc-200 dark:border-zinc-800">
         <Link href="/" className="flex items-center gap-2 text-xl font-bold text-zinc-900 dark:text-white">
           <img src="/logo.png" alt="OmeGame" className="w-6 h-6" />
@@ -72,7 +72,7 @@ function ChatContent() {
 export default function ChatPage() {
   return (
     <Suspense fallback={
-      <div className="h-screen flex items-center justify-center bg-white dark:bg-zinc-950 text-zinc-600 dark:text-zinc-400">
+      <div className="h-dvh flex items-center justify-center bg-white dark:bg-zinc-950 text-zinc-600 dark:text-zinc-400">
         Loading...
       </div>
     }>
